@@ -4,3 +4,4 @@ Welcome to the SharkbotsFtcRobotController
 * Downloading Android Studio [site](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-guide.pdf).
 * Help with [GitHub](https://github.com/sharkbots/SharkbotsFtcRobotController/wiki/GitHub-Workflow), simple edition.
 * Using GitHub within Android Studio [web](https://betterprogramming.pub/how-to-use-git-in-android-studio-part-1-a8a554006aad)
+* FTC software doc [site](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html).
